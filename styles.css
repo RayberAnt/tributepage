@@ -61,14 +61,23 @@ img {
 }
 
 .p-footer {
-    max-width: 240px;
-    margin: 0 auto;
+    max-width: 545px;
+    margin: 0 auto 50px auto;
 }
 
-@media (min-width: 412px) {
+@media (max-width: 460px) {
     
+    h1 {
+        font-size: 30px;
+    }
+
+    .life-time {
+        font-size: 19px;
+    }
+
 }
 
 .author {
     text-align: center;
 }
+
